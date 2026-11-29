@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>城市驾驶 - 俯视开车游戏</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    
+    <!-- HUD 超链接层（叠在画布上：键盘使用方式 / 提示框关闭） -->
+    <div id="hudLinks">
+        <a id="keyboardLink" href="javascript:void(0)">键盘使用方式</a>
+        <a id="hintClose" href="javascript:void(0)">关闭</a>
+    </div>
+    
+    <!-- 加载游戏模块（按依赖顺序） -->
+    <script src="js/constants.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/camera.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/traffic.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/pedestrian.js"></script>
+    <script src="js/collision.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
